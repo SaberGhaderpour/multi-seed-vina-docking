@@ -1,0 +1,3 @@
+name,pubchem_cid,site_marker,smiles
+warfarin,54678486,Sudlow_Site_I,"CC(=O)CC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)O"
+ibuprofen,3672,Sudlow_Site_II,"CC(C)CC1=CC=C(C=C1)C(C)C(=O)O"
