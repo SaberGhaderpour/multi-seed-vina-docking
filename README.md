@@ -61,9 +61,3 @@ Audited Benchmark Results (4OR0 Chain A, pH 7.4 Anions, Exhaustiveness = 16, n =
 
 Author & License
 Saber Ghaderpour — Ph.D. Candidate in Neuroscience, Tehran University of Medical SciencesORCID: 0000-0001-5661-1650 | License: MIT
----
-
-## 3. Suggested Commit Message (GitHub Desktop)
-
-```text
-Publish audited v2 pipeline, Times New Roman validation figures, and full README
